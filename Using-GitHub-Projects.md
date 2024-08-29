@@ -21,7 +21,7 @@ In the `Board` view|In the `Table` view
 5. Write a description. You can `Ctrl+V` any images to upload them, then click `Update comment`.
 ![image](https://user-images.githubusercontent.com/69071853/213863262-38556a72-be43-4d3c-9658-1e6c4a17e139.png)
 6. You can repeat steps 4-5 in the future to add any more details.
-7. Click `Convert to Issue` on the right, and select `2024`.
+7. Click `Convert to Issue` on the right, and select `2025`.
 ![image](https://user-images.githubusercontent.com/69071853/213863294-c2077fd7-cda3-428a-9f0b-77bbc8bbdb51.png)
 8. Click the button next to `Labels` and select descriptive categories.
 9. Do the same for `Assignees`, for whoever the task is for, if it has been agreed.

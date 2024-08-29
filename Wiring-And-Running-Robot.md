@@ -1,6 +1,6 @@
 # 🚨 Wiring and Running Robot
 
-> [🔌For how to install code on the robot and run it, please see this page.](https://github.com/BrightonFRC/2024/wiki/Running-Code-on-the-Robot)
+> [🔌For how to install code on the robot and run it, please see this page.](https://github.com/BrightonFRC/2025/wiki/Running-Code-on-the-Robot)
 
 ## Safety Rules
 When testing the robot, we must follow these rules to keep everyone, the building, and the robot safe (from Mr. S):

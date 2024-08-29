@@ -13,26 +13,26 @@
 ### Create a page and link it here when we have any competitions.
 
 ## Everyday Resources
-### [📃 Documentation](https://github.com/BrightonFRC/2024/wiki/Documentation)
-### [🤔 Common Bugs And FAQs](https://github.com/BrightonFRC/2024/wiki/Common-Bugs-And-FAQs)
-### [🚨 Wiring And Running Robot (including Safety Rules)](https://github.com/BrightonFRC/2024/wiki/Wiring-And-Running-Robot)
-### [🎓 Independent Learning for FRC](https://github.com/BrightonFRC/2024/wiki/Independent-Learning-For-FRC)
+### [📃 Documentation](https://github.com/BrightonFRC/2025/wiki/Documentation)
+### [🤔 Common Bugs And FAQs](https://github.com/BrightonFRC/2025/wiki/Common-Bugs-And-FAQs)
+### [🚨 Wiring And Running Robot (including Safety Rules)](https://github.com/BrightonFRC/2025/wiki/Wiring-And-Running-Robot)
+### [🎓 Independent Learning for FRC](https://github.com/BrightonFRC/2025/wiki/Independent-Learning-For-FRC)
 
 ## Getting Started
-### 1. [:octocat: Joining on GitHub](https://github.com/BrightonFRC/2024/wiki/Joining-on-GitHub)
-### 2. [☕ Learn Java](https://github.com/BrightonFRC/2024/wiki/Learn-Java)
-### 3. [💻 Setting up the Development Environment](https://github.com/BrightonFRC/2024/wiki/Setting-Up-The-Development-Environment)
+### 1. [:octocat: Joining on GitHub](https://github.com/BrightonFRC/2025/wiki/Joining-on-GitHub)
+### 2. [☕ Learn Java](https://github.com/BrightonFRC/2025/wiki/Learn-Java)
+### 3. [💻 Setting up the Development Environment](https://github.com/BrightonFRC/2025/wiki/Setting-Up-The-Development-Environment)
 
 ## Writing Code
-### 1. [💾 Saving and Uploading Code](https://github.com/BrightonFRC/2024/wiki/Saving-and-Uploading-Code)
-### 2. [🌳 Using Branches, Pull Requests, and Merging](https://github.com/BrightonFRC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)
-### 3. [🔌 Running code on the robot](https://github.com/BrightonFRC/2024/wiki/Running-Code-on-the-Robot)
-### 4. [🧊 Simulating your code at home](https://github.com/BrightonFRC/2024/wiki/Simulating-Your-Code-At-Home)
+### 1. [💾 Saving and Uploading Code](https://github.com/BrightonFRC/2025/wiki/Saving-and-Uploading-Code)
+### 2. [🌳 Using Branches, Pull Requests, and Merging](https://github.com/BrightonFRC/2025/wiki/Using-Branches,-Pull-Requests,-and-Merging)
+### 3. [🔌 Running code on the robot](https://github.com/BrightonFRC/2025/wiki/Running-Code-on-the-Robot)
+### 4. [🧊 Simulating your code at home](https://github.com/BrightonFRC/2025/wiki/Simulating-Your-Code-At-Home)
 ## Organisation
-### 1. [☑️ Using GitHub Projects](https://github.com/BrightonFRC/2024/wiki/Using-GitHub-Projects)
+### 1. [☑️ Using GitHub Projects](https://github.com/BrightonFRC/2025/wiki/Using-GitHub-Projects)
 ## Advanced / Specific
-### 1. [📊 PID: Theory and Tuning](https://github.com/BrightonFRC/2024/wiki/PID-Theory-And-Tuning)
-### 2. [🎨 Color sensor](https://github.com/brightonfrc/2024/wiki/Color-sensor#color-sensor-useful-info)
+### 1. [📊 PID: Theory and Tuning](https://github.com/BrightonFRC/2025/wiki/PID-Theory-And-Tuning)
+### 2. [🎨 Color sensor](https://github.com/brightonfrc/2025/wiki/Color-sensor#color-sensor-useful-info)
 TODO: More specific ways of doing things, explanations of theory, and coverage of certain themes (eg. Computer Vision) for helping future years and/or our public reputation and outreach awards.
-### 3. [🛞 Swerve Drive Odometry](https://github.com/brightonfrc/2024/wiki/Swerve_Drive_Odometry)
+### 3. [🛞 Swerve Drive Odometry](https://github.com/brightonfrc/2025/wiki/Swerve-Drive-Odometry)
 Note: This is just the barebones minimum to set up the Odometry. I don't even understand what the methods do.
