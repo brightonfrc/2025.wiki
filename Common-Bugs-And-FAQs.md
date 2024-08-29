@@ -69,17 +69,17 @@ Caused by: java.lang.ClassNotFoundException: org.gradle.wrapper.GradleWrapperMai
 The reason was that a folder named in non-English letters contained the code folder. Here's how to fix it:
 
 1. Press `Ctrl`+`Shift`+`'` in WPILib VS Code. A terminal should open.
-![image](https://github.com/brightonfrc/2024/assets/69071853/714eb8f5-3383-4ff8-97fd-d7601ca8e31a)
+![Screenshot](https://github.com/user-attachments/assets/71f2b856-484f-4aa8-a014-bc3bd016d19f)
 
 2. The file path will contain non-English characters, and that is the cause of the bug. Navigate in File Explorer to the parent folder of the path, selecting the folder the path refers to. This is your cloned version of the GitHub repository (the code).
-![image](https://github.com/brightonfrc/2024/assets/69071853/164f3ef3-ec4d-4254-8eef-4ab507f01b1a)
+![Screenshot](https://github.com/user-attachments/assets/a1b28f7e-dbfb-4989-a130-24642a53494a)
 
 3. Close GitHub Desktop if it is open and close WPILib VS Code. Now, either rename the non-English folder (汉字 here) or move (don't copy) the code folder (2023-offseason) to another folder so the path shown at the top of File Explorer consists of only letters, numbers, spaces, `-`s, `_`s, etc.
-![image](https://github.com/brightonfrc/2024/assets/69071853/3c64d789-4546-4c23-b37d-de413667eae4)
+![Screenshot](https://github.com/user-attachments/assets/6fbd33c6-00bc-4fe2-8ed0-484e4989f551)
 
 4. Open GitHub Desktop and switch to the Robotics repository (2023-offseason here). Click "Locate" on the error message that shows up and select the new location of the code folder.
 5. Open WPILib VS Code, press Ctrl+K then Ctrl+O to open a folder, then select the new location of the code folder again.
-![image](https://github.com/brightonfrc/2024/assets/69071853/e9e43f01-6937-4579-8d32-a1818a5c8716)
+![Screenshot](https://github.com/user-attachments/assets/8b6b316f-08a4-4c0a-9dbd-45558c2803a3)
 
 </details>
 
