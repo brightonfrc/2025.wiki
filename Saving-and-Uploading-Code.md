@@ -15,7 +15,7 @@ Once you have made changes to the code, please follow the instructions below to 
 
 > |a|b|c|
 > |---|---|---|
-> |![image](https://github.com/brightonfrc/2024/assets/69071853/b1b897f8-f79d-4ca0-b769-4fd5937223f6)|![image](https://github.com/brightonfrc/2024/assets/69071853/fe781465-936a-4762-b7c2-dc3736fa9ef4)|![image](https://github.com/brightonfrc/2024/assets/69071853/c2685fc6-58f4-446f-bad4-50f79e80c34d)|
+> |![Screenshot](https://github.com/user-attachments/assets/e02c5057-0d56-4841-a3dc-22c9c0a937ba)|![Screenshot](https://github.com/user-attachments/assets/51ddfb79-f792-4f4c-8df2-67139b9a1fb2)|![Screenshot](https://github.com/user-attachments/assets/74985fd9-cc48-4d26-b178-843cad561198)|
 
 4. After you have **made changes** to the code, they will show up on the right-hand-side of the screen. Add a title and description for your change, and click **Commit to `main`**.
 > ![image](https://user-images.githubusercontent.com/69071853/202842988-4dfd1ca1-7599-447a-9802-a166c9445d5f.png)
