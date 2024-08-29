@@ -1,4 +1,7 @@
 # 🌳 Using Branches, Pull Requests, and Merging
+
+> Unfortunately GitHub's fix of a bug made the image URLs below not work. Most of this page makes sense without the images, but if you have the time please edit this page and replace the images!
+
 ## Theory
 * [The GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) - Please read this article first. 
 
@@ -14,7 +17,7 @@
 Here's an in-depth visual explanation of our approach, and this is how you should implement each feature from the [Project](https://github.com/BrightonFRC/2025/wiki/Using-GitHub-Projects). It can be annoying at first, but is a technique that is widely used, avoids buggy code ending up in our robot while playing and makes testing easier.
 |Image|Description|
 |---|---|
-|![image](https://github.com/brightonfrc/2024/assets/69071853/9ba8abec-712e-4cfc-8a2f-a973ac915e57) <sub><sup>From GitHub Training Kit, Open-Source and © 2022 GitHub, Inc. Modified.</sup></sub>|Our approach incorporates testing and team development into the GitHub Flow.|
+|![Diagram](https://github.com/user-attachments/assets/b5878b47-05c0-4fdb-9656-844c97855b92) <sub><sup>From GitHub Training Kit, Open-Source and © 2022 GitHub, Inc. Modified.</sup></sub>|Our approach incorporates testing and team development into the GitHub Flow.|
 |![image](https://github.com/brightonfrc/2024/assets/69071853/9864a299-d40c-42ca-8534-d4410d397e9f)|In a session, a **team/person is assigned a task** (GitHub Issue) from the [Project](https://github.com/BrightonFRC/2025/wiki/Using-GitHub-Projects). They choose who will do what part of the task, by \@mentioning usernames in the Issue description. Also add these people as "Assignees" to the right and click "Comment". Drag the task into "To Do".|
 |![image](https://github.com/brightonfrc/2024/assets/69071853/4757a102-79bd-4bb9-94f2-3480b75b2933)|The team **creates a new branch from the main branch**, named in a sensible way that represents their task (e.g. `computer-vision-navigation` or `arm-setpoints`). Do this by clicking the "Open in New Tab" button to the right of an Issue in the Project, then clicking "Create a Branch" under the "Development" area on the right. Rename the default name shown to a more logical one, in this case `swerve-tank-drive`. Ensure "Open branch with GitHub Desktop" is selected.|
 |![image](https://github.com/brightonfrc/2024/assets/69071853/066b1d50-31fa-4147-9fea-574f90c06946)|If this notification opens, ensure the box is ticked and click "Open". Otherwise, just open GitHub Desktop.|
