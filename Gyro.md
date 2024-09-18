@@ -1,1 +1,0 @@
-A gyro is a device used to tell the bearing of the robot
