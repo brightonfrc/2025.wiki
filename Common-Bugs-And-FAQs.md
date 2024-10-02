@@ -109,3 +109,22 @@ The reason was that [the Driver Station creates these entries behind the scenes,
 - Remove the entries from Shuffleboard by selecting them (drag to form a rectangle around them), right-clicking them and clicking "Remove".
 
 </details>
+
+## Git self-signed/untrusted SSL certificate
+
+Git, from GitHub Desktop or the command line, does not trust GitHub.com's SSL certificate because of a self-signed certificate in the certificate chain.
+
+<details><summary><b>Solution</b> (click)</summary><br/>
+
+The reason was the school Internet's decrypt trust certificate. Assuming you have installed this certificate to your computer and are using Windows, you should do the following:
+
+1. Close any IDEs (e.g. WPILib VS Code) and GitHub Desktop windows you have open.
+2. Open the *Add or Remove Programs* settings from the start menu.
+3. Uninstall Git.
+4. Go to <https://git-scm.com> and install Git for Windows.
+5. Follow the installation as normal, **except when you see "Install SSL" choose Windows SSL rather than Git-packaged SSL:**
+   ![Screenshot](https://github.com/user-attachments/assets/159d1be8-cc27-443d-9efb-086966f80b00)
+6. Reopen your IDE / GitHub desktop and try to clone a GitHub repo **via HTTPS** (format `https://github.com/user/repo/`).
+7. Please note that cloning a repo via SSH (format `git@github.com:user/repo`) is not supported by the school firewall and never has been.
+
+</details>
