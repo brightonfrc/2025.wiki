@@ -1,3 +1,3 @@
 # Here are the links to two powerpoint presentations containing a barebones explaination on OOP and Command Based Programming
-* Command Based Programming`https://brightoncollege-my.sharepoint.com/:p:/g/personal/10eharjabrata_brightoncollege_net/EaUdymFzyrJNlIfnqoysA3sBnGBXoeAwP2X-VIR40x040Q`
-* OOP `https://brightoncollege-my.sharepoint.com/:p:/g/personal/10eharjabrata_brightoncollege_net/EZMNNGvpFl1HnrXEVSGdzLQB_MKNi5OzkLjmUOrbh5P5NQ?e=90zWNK`
+* [Command Based Programming](https://brightoncollege-my.sharepoint.com/:p:/g/personal/10eharjabrata_brightoncollege_net/EaUdymFzyrJNlIfnqoysA3sBnGBXoeAwP2X-VIR40x040Q)
+* [OOP](https://brightoncollege-my.sharepoint.com/:p:/g/personal/10eharjabrata_brightoncollege_net/EZMNNGvpFl1HnrXEVSGdzLQB_MKNi5OzkLjmUOrbh5P5NQ?e=90zWNK)
