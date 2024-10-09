@@ -28,6 +28,7 @@
 ### 2. [🌳 Using Branches, Pull Requests, and Merging](https://github.com/BrightonFRC/2025/wiki/Using-Branches,-Pull-Requests,-and-Merging)
 ### 3. [🔌 Running code on the robot](https://github.com/BrightonFRC/2025/wiki/Running-Code-on-the-Robot)
 ### 4. [🧊 Simulating your code at home](https://github.com/BrightonFRC/2025/wiki/Simulating-Your-Code-At-Home)
+### 5. [PowerPoint links](https://github.com/brightonfrc/2025/wiki/Power-Point-Links)
 ## Organisation
 ### 1. [☑️ Using GitHub Projects](https://github.com/BrightonFRC/2025/wiki/Using-GitHub-Projects)
 ## Advanced / Specific
