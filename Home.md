@@ -14,6 +14,7 @@
 
 ## Everyday Resources
 ### [📃 Documentation](https://github.com/BrightonFRC/2025/wiki/Documentation)
+### [👩‍💻 The Code Editor](https://github.com/BrightonFRC/2025/wiki/The-Code-Editor)
 ### [🤔 Common Bugs And FAQs](https://github.com/BrightonFRC/2025/wiki/Common-Bugs-And-FAQs)
 ### [🚨 Wiring And Running Robot (including Safety Rules)](https://github.com/BrightonFRC/2025/wiki/Wiring-And-Running-Robot)
 ### [🎓 Independent Learning for FRC](https://github.com/BrightonFRC/2025/wiki/Independent-Learning-For-FRC)
